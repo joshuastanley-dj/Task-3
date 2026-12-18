@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 16 practice-data cases match expected_output (T08=1 others=0),All 16 cases matched (16/16 PASS),Pass,Verified in full 16-case testbench log and EPWave waveform
+T02,Missing or empty input,out_y=x (propagates unknown X without silent substitution when input_b=X),out_y=x,Pass,Verified in MISS testbench case log
+T03,Constraint violation,out_y=0 (active-high reset=1 overrides enable=1 across T09-T16),out_y=0,Pass,Verified in T09-T16 testbench log and EPWave waveform
